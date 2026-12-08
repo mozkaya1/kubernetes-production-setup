@@ -3,7 +3,7 @@ kind: Service
 metadata:
   annotations:
     argocd.argoproj.io/tracking-id: weather-api-argo:/Service:musti-apps/waste-calendar-nodeport
-    field.cattle.io/publicEndpoints: '[{"port":30005,"protocol":"TCP","serviceName":"musti-apps:waste-calender-nodeport","allNodes":true}]'
+    field.cattle.io/publicEndpoints: '[{"port":30005,"protocol":"TCP","serviceName":"musti-apps:waste-calendar-nodeport","allNodes":true}]'
     field.cattle.io/targetWorkloadIds: '["musti-apps/weather-api"]'
     management.cattle.io/ui-managed: "true"
   name: waste-calendar-nodeport
